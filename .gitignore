@@ -1,0 +1,18 @@
+# Cache de runtime e logs (nunca versionar)
+cache/
+log/
+*.log
+
+# Dependências e arquivos do sistema/editor
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Backups e pacotes gerados
+*.bak
+*.backup
+*.zip
+*.streamDeckPlugin
+*.sdPlugin
+*.SDPlugin
